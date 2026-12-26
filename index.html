@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d18">
+  <meta name="description" content="KYRIE FUTURE — platformă modernă pentru descoperirea, organizarea și evaluarea aplicațiilor digitale.">
+  <title>KYRIE FUTURE — Digital Ecosystem</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="KYRIE FUTURE Acasă">
+      <span class="brand-mark">K</span><span>KYRIE <b>FUTURE</b><small>DIGITAL ECOSYSTEM</small></span>
+    </a>
+    <nav class="desktop-nav" aria-label="Navigare principală">
+      <a class="active" href="#discover">Descoperă</a><a href="#categories">Categorii</a><a href="#safety">Siguranță</a>
+    </nav>
+    <div class="top-actions">
+      <button class="icon-btn" id="themeBtn" aria-label="Schimbă tema" title="Schimbă tema">◐</button>
+      <button class="profile-btn" id="favoritesNav"><span>♡</span><span class="hide-mobile">Favorite</span><i id="favCount">0</i></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="discover">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> PLATFORMĂ DIGITALĂ • VERSIUNEA 1.0</div>
+        <h1>Descoperă.<br><em>Explorează.</em><br>Construiește viitorul.</h1>
+        <p>Un spațiu modern pentru aplicații, jocuri și instrumente digitale. Caută, organizează și descoperă tehnologia într-un singur loc.</p>
+        <div class="hero-actions"><a class="primary-btn" href="#catalog">Explorează catalogul <span>↗</span></a><button class="secondary-btn" id="submitOpen">Propune o aplicație ＋</button></div>
+        <div class="hero-stats"><div><b>01</b><span>Platformă proprie</span></div><div><b>∞</b><span>Posibilități de extindere</span></div><div><b>24/7</b><span>Acces web</span></div></div>
+      </div>
+      <div class="hero-visual">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="core-card"><div class="core-symbol">K</div><div class="core-label">KYRIE FUTURE</div><div class="core-sub">TECHNOLOGY FOR HUMANITY</div><div class="core-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+        <div class="float-chip chip-ai">✦ AI LAB <small>Creativity tools</small></div>
+        <div class="float-chip chip-app">▦ APP UNIVERSE <small>Discover apps</small></div>
+        <div class="float-chip chip-safe">◇ SAFETY FIRST <small>Trust & transparency</small></div>
+      </div>
+    </section>
+
+    <section class="search-panel" aria-label="Căutare aplicații">
+      <div class="search-icon">⌕</div><input id="searchInput" type="search" placeholder="Caută aplicații, jocuri, instrumente..." autocomplete="off">
+      <kbd>ENTER</kbd><button id="clearSearch" class="clear-search" aria-label="Șterge căutarea">×</button>
+    </section>
+
+    <section class="section" id="categories">
+      <div class="section-head"><div><div class="eyebrow">EXPLOREAZĂ UNIVERSUL</div><h2>Categorii</h2></div><span class="muted">Alege un domeniu</span></div>
+      <div class="category-grid" id="categoryGrid">
+        <button class="category-card selected" data-category="Toate"><span class="cat-icon">✧</span><b>Toate</b><small>Catalog complet</small></button>
+        <button class="category-card" data-category="Inteligență artificială"><span class="cat-icon">◈</span><b>Inteligență artificială</b><small>AI & asistenți</small></button>
+        <button class="category-card" data-category="Productivitate"><span class="cat-icon">▤</span><b>Productivitate</b><small>Lucru & organizare</small></button>
+        <button class="category-card" data-category="Creativitate"><span class="cat-icon">✦</span><b>Creativitate</b><small>Foto, video & design</small></button>
+        <button class="category-card" data-category="Jocuri"><span class="cat-icon">⌁</span><b>Jocuri</b><small>Distracție & gaming</small></button>
+        <button class="category-card" data-category="Utilitare"><span class="cat-icon">⚙</span><b>Utilitare</b><small>Instrumente practice</small></button>
+      </div>
+    </section>
+
+    <section class="section catalog-section" id="catalog">
+      <div class="section-head catalog-head"><div><div class="eyebrow">BIBLIOTECA DIGITALĂ</div><h2 id="catalogTitle">Aplicații recomandate</h2><p class="muted" id="resultCount">Selecție demonstrativă pentru testarea platformei</p></div>
+        <div class="filters"><select id="sortSelect" aria-label="Sortează aplicațiile"><option value="featured">Recomandate</option><option value="az">Nume: A–Z</option><option value="new">Adăugate recent</option></select><button class="filter-btn" id="showFavorites">♡ Favorite</button></div>
+      </div>
+      <div class="app-grid" id="appGrid"></div>
+      <div class="empty-state" id="emptyState" hidden><div>⌕</div><h3>Nu am găsit rezultate</h3><p>Încearcă alt termen sau schimbă categoria.</p><button class="secondary-btn" id="resetFilters">Resetează filtrele</button></div>
+    </section>
+
+    <section class="feature-band">
+      <div class="feature-orb">✧</div><div><div class="eyebrow">URMĂTORUL NIVEL</div><h2>Mai mult decât un magazin de aplicații.</h2><p>KYRIE FUTURE este fundația unui ecosistem care poate crește cu instrumente AI, profiluri de dezvoltatori, recenzii și distribuție verificată.</p></div><a href="#roadmap" class="text-link">Vezi direcția ↗</a>
+    </section>
+
+    <section class="section" id="safety">
+      <div class="section-head"><div><div class="eyebrow">ÎNCREDERE ȘI TRANSPARENȚĂ</div><h2>Siguranța contează.</h2></div></div>
+      <div class="safety-grid">
+        <article class="safety-card"><span>◇</span><h3>Surse transparente</h3><p>Fiecare aplicație trebuie să aibă o sursă oficială sau un dezvoltator identificabil înainte de distribuire.</p></article>
+        <article class="safety-card"><span>⌁</span><h3>Verificare înainte de instalare</h3><p>În această versiune nu distribuim fișiere APK. Nu afișăm verificări antivirus sau semnături care nu au fost efectuate.</p></article>
+        <article class="safety-card"><span>▣</span><h3>Istoric de versiuni</h3><p>Pregătit pentru evidența versiunilor, notelor de actualizare și compatibilității Android.</p></article>
+      </div>
+    </section>
+
+    <section class="section roadmap" id="roadmap">
+      <div class="eyebrow">VIZIUNEA NOASTRĂ</div><h2>Construim în etape.</h2>
+      <div class="roadmap-grid">
+        <div class="road-step done"><span>01</span><b>Platforma web</b><small>Catalog, căutare, categorii și favorite</small><i>Disponibilă pentru testare</i></div>
+        <div class="road-step"><span>02</span><b>Conturi & comunitate</b><small>Profiluri, recenzii și liste sincronizate</small><i>Necesită backend</i></div>
+        <div class="road-step"><span>03</span><b>Laborator AI</b><small>Instrumente de creare și asistență</small><i>Necesită servicii AI</i></div>
+        <div class="road-step"><span>04</span><b>Distribuție verificată</b><small>Flux sigur pentru aplicații și versiuni</small><i>Necesită infrastructură și audit</i></div>
+      </div>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">K</span><span>KYRIE <b>FUTURE</b><small>TECHNOLOGY FOR HUMANITY</small></span></a><p>Creat pentru oameni, deschis către viitor.</p><small>© <span id="year"></span> KYRIE FUTURE · Versiunea 1.0 · Catalog demonstrativ</small></footer>
+
+  <dialog id="appDialog" class="modal"><button class="modal-close" data-close="appDialog" aria-label="Închide">×</button><div id="appDetails"></div></dialog>
+  <dialog id="submitDialog" class="modal submit-modal"><button class="modal-close" data-close="submitDialog" aria-label="Închide">×</button><div class="eyebrow">COMUNITATEA KYRIE</div><h2>Propune o aplicație</h2><p class="muted">Propunerea se salvează doar în acest browser în versiunea demonstrativă.</p><form id="submitForm"><label>Numele aplicației<input required maxlength="50" id="newName" placeholder="Ex. Aplicația mea"></label><label>Categoria<select id="newCategory"><option>Inteligență artificială</option><option>Productivitate</option><option>Creativitate</option><option>Jocuri</option><option>Utilitare</option></select></label><label>Descriere<textarea required maxlength="240" id="newDescription" rows="3" placeholder="Ce face aplicația?"></textarea></label><label>Link oficial (opțional)<input type="url" id="newUrl" placeholder="https://..."></label><button class="primary-btn full-btn" type="submit">Salvează propunerea ↗</button></form></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
